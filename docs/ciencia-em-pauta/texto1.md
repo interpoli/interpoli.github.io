@@ -41,6 +41,7 @@ Mas como esses princípios são incorporados às instituições e às práticas 
 
 ### Referências
 
+
 KROPF, Simone Petraglia; LIMA, Nísia Trindade. Os valores e a prática institucional da ciência: as concepções de Robert Merton e Thomas Kuhn. **História, Ciências, Saúde**, Manguinhos, v. 5, n. 3, 1999. DOI: 10.1590/S0104-59701999000100002. Disponível em: <a href="https://www.scielo.br/j/hcsm/a/bCw3JG3JmHMwt4NH9WBFvxM/?lang=pt" target="_blank">Acesse o artigo</a>
 
 ROCHA, Ednéia Silva Santos; ANDRADE, Diogo Roberto da Silva. Integridade científica nos periódicos de Ciência da Informação: análise de conteúdo das diretrizes para submissão de artigos. **Transinformação**, Campinas, v. 35, e220017, 2023. DOI: 10.1590/2318-0889202335e220017. Disponível em: <a href="https://periodicos.puc-campinas.edu.br/transinfo/article/view/10063" target="_blank">Acesse o artigo</a>
