@@ -10,7 +10,7 @@
   </a>
 </div>
 
-**Veja também o post no Instagram:** link  
+<a href="[https://revistas.pucp.edu.pe/index.php/alexandria/pt_BR/article/view/3918](https://www.instagram.com/p/Dg-abPtkd3G/?img_index=1)" target="_blank">**Clique aqui e veja também o post no Instagram**</a> 
 
 De onde vêm as regras da ciência? Você sabe o que significa falar em integridade científica? Antes de chegar a essa discussão, é preciso compreender como as normas e os valores passaram a ser pensados como parte da própria ciência.
 
